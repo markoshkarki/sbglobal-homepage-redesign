@@ -1,0 +1,22 @@
+:root {
+    /* ==================== Colors ==================== */
+    --color-primary: #fbb919;
+    --color-text: #f2f2f2;
+    --color-white: #ffffff;
+    --color-black: #000000;
+
+    /* ==================== Typography ==================== */
+    --font-primary: "Poppins", sans-serif;
+
+    /* ==================== Layout ==================== */
+    --container-width: 1240px;
+    --container-padding: 10px;
+
+    /* ==================== Border Radius ==================== */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 999px;
+
+    /* ==================== Transition ==================== */
+    --transition: all 0.3s ease;
+}
