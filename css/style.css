@@ -84,12 +84,27 @@ body {
 .button--primary {
     background-color: var(--color-primary);
     color: var(--color-black);
+    border: 1px solid transparent;
     border-radius: var(--radius-lg);
+    transition: var(--transition);
 }
 
-.button--primary img {
+.button--primary svg {
     width: 12px;
     height: 12px;
+    transition: transform 0.3s ease;
+    transform-origin: center;
+}
+
+.button--primary:hover {
+    background-color: var(--color-black);
+    color: var(--color-primary);
+    border-color: #383838;
+    transform: translateY(-2px);
+}
+
+.button--primary:hover svg {
+    transform: translateX(2px) rotate(54deg);
 }
 
 /* ==================== Hamburger Active ==================== */
@@ -180,7 +195,6 @@ body {
 .hero {
     position: relative;
     overflow: hidden;
-    min-height: calc(100vh - 80px);
     padding: 120px 0 60px;
 }
 
@@ -252,13 +266,134 @@ body {
 }
 
 .hero__contact-link {
+    position: relative;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    letter-spacing: 0.8px;
+
+    opacity: 0.6;
+
+    text-decoration: none;
+
+    transition: var(--transition);
+}
+
+.hero__contact-link::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -2px;
+
+    width: 100%;
+    height: 1px;
+
+    background: currentColor;
+
+    transform: scaleX(0.4);
+    transform-origin: center;
+
+    transition: transform 0.3s ease;
+}
+
+.hero__contact-link:hover {
+    opacity: 1;
+}
+
+.hero__contact-link:hover::after {
+    transform: scaleX(1);
+}
+
+/* ==================== Services ==================== */
+
+.services {
+    padding: 64px 0;
+    background-color: var(--color-section);
+    margin-top: 10px;
+}
+
+.services__header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    text-align: center;
+}
+
+.services__badge {
+    display: inline-flex;
+    width: 120px;
+    height: 30px;
+    justify-content: center;
+    align-items: center;
+    padding: 6px 12px;
+    border: 1px solid #383838;
+    border-radius: var(--radius-lg);
+    color: var(--color-primary);
     font-size: 14px;
     font-weight: 500;
-    padding: 4px;
-    line-height: 18px;
-    letter-spacing: 0.8px;
-    opacity: 0.6;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-    transition: var(--transition);
+    line-height: 1.3;
+    letter-spacing: 1px;
+}
+
+.services__title {
+    max-width: 375px;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--color-text);
+    text-align: center;
+}
+
+.services__divider {
+    width: 76px;
+    height: 3px;
+    background-color: #6d5100;
+    border-radius: var(--radius-lg);
+}
+
+.services__list {
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.service {
+    width: 100%;
+    padding: 0px 50px;
+}
+
+.service__content {
+    max-width: 344px;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 16px;
+    border-bottom: 1px solid #383838;
+}
+
+.service:last-child .service__content {
+    border-bottom: none;
+}
+
+.service__title {
+    color: var(--color-primary);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.service__description {
+    max-width: 260px;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.2;
+    text-align: center;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.7);
 }
