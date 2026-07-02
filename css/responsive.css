@@ -3,6 +3,36 @@
     .container {
         padding-inline: 20px;
     }
+
+    .hero {
+        padding: 120px 40px;
+    }
+
+    .hero__content {
+        max-width: 700px;
+        margin-inline: auto;
+    }
+
+    .hero__title {
+        max-width: 650px;
+        font-size: 48px;
+        line-height: 1.1;
+    }
+
+    .hero__description {
+        max-width: 480px;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .hero__stats {
+        justify-content: center;
+        gap: 48px;
+    }
+
+    .hero__stat {
+        flex: 0 1 auto;
+    }
 }
 
 /* ==================== Desktop ==================== */
@@ -49,6 +79,34 @@
     .mobile-nav {
         display: none;
     }
+
+    .hero {
+        padding: 120px 60px;
+    }
+
+    .hero__content {
+        max-width: 900px;
+    }
+
+    .hero__title {
+        max-width: 850px;
+        font-size: 60px;
+        line-height: 1.05;
+    }
+
+    .hero__description {
+        max-width: 600px;
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    .hero__stats {
+        gap: 64px;
+    }
+
+    .hero .button {
+        width: 230px;
+    }
 }
 
 /* ==================== Large Desktop ==================== */
@@ -59,5 +117,23 @@
 
     .navbar__menu {
         gap: 48px;
+    }
+
+    .hero {
+        padding-top: 120px 60px;
+    }
+
+    .hero__content {
+        max-width: 1000px;
+    }
+
+    .hero__title {
+        max-width: 920px;
+        font-size: 64px;
+        line-height: 1.2;
+    }
+
+    .hero__stats {
+        gap: 80px;
     }
 }
