@@ -284,6 +284,132 @@
     .service:not(:nth-child(3n)) .service__content {
         border-right: 1px solid #383838;
     }
+
+    /* Process */
+
+    .process {
+        padding: 120px 0;
+    }
+
+    .process__header {
+        gap: 20px;
+    }
+
+    .process__title {
+        max-width: 760px;
+        font-size: 56px;
+    }
+
+    .process__divider {
+        width: 96px;
+    }
+
+    .process__timeline {
+        position: relative;
+
+        margin-top: 88px;
+
+        display: grid;
+
+        grid-template-columns: repeat(5, 1fr);
+
+        align-items: start;
+    }
+
+    /* Horizontal Timeline */
+
+    .process__timeline::before {
+        content: "";
+        position: absolute;
+
+        top: 35px;
+        left: 10%;
+        width: 80%;
+        height: 1px;
+
+        background: repeating-linear-gradient(
+            to right,
+            #6d5100 0 16px,
+            transparent 16px 28px
+        );
+    }
+
+    .process-card {
+        position: relative;
+    }
+
+    .process-card:nth-child(even) {
+        margin-top: 120px;
+    }
+
+    /* Vertical Connectors */
+
+    .process-card:nth-child(2)::before,
+    .process-card:nth-child(4)::before {
+        content: "";
+
+        position: absolute;
+
+        top: -84px;
+
+        left: 50%;
+
+        height: 84px;
+
+        width: 2px;
+
+        background: repeating-linear-gradient(
+            to bottom,
+            #6d5100 0 16px,
+            transparent 16px 28px
+        );
+    }
+
+    .process-card__icon {
+        width: 72px;
+        height: 72px;
+
+        margin-inline: auto;
+    }
+
+    .process-card__icon img {
+        width: 34px;
+        height: 34px;
+    }
+
+    .process-card__number {
+        width: 28px;
+        height: 28px;
+
+        font-size: 12px;
+    }
+
+    .process-card__title {
+        font-size: 18px;
+    }
+
+    .process-card__description {
+        max-width: 170px;
+
+        margin-inline: auto;
+
+        font-size: 13px;
+
+        line-height: 1.4;
+    }
+
+    /* Fine Tune Timeline */
+    .process-card:nth-child(1) {
+        transform: translateY(-6px);
+    }
+
+    .process-card:nth-child(3) {
+        transform: translateY(-10px);
+    }
+
+    .process-card:nth-child(5) {
+        transform: translateY(-6px);
+    }
 }
 
 /* ==================== Large Desktop ==================== */
@@ -345,5 +471,67 @@
 
     .service__description {
         max-width: 290px;
+    }
+
+    /* ==================== Process ==================== */
+
+    .process {
+        padding: 140px 0;
+    }
+
+    .process__title {
+        max-width: 820px;
+
+        font-size: 64px;
+    }
+
+    .process__divider {
+        width: 100px;
+    }
+
+    .process__timeline {
+        margin-top: 100px;
+    }
+
+    .process__timeline::before {
+        top: 42px;
+    }
+
+    .process-card:nth-child(even) {
+        margin-top: 140px;
+    }
+
+    .process-card:nth-child(2)::before,
+    .process-card:nth-child(4)::before {
+        top: -98px;
+
+        height: 98px;
+    }
+
+    .process-card__icon {
+        width: 84px;
+        height: 84px;
+    }
+
+    .process-card__icon img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .process-card__number {
+        width: 30px;
+        height: 30px;
+
+        font-size: 13px;
+    }
+
+    .process-card__title {
+        font-size: 20px;
+    }
+
+    .process-card__description {
+        max-width: 190px;
+
+        font-size: 14px;
     }
 }
