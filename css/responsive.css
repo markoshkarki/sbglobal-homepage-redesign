@@ -1,0 +1,63 @@
+/* ==================== Tablet ==================== */
+@media (min-width: 768px) {
+    .container {
+        padding-inline: 20px;
+    }
+}
+
+/* ==================== Desktop ==================== */
+@media (min-width: 1024px) {
+    .navbar__right {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: min(100%, 531px);
+    }
+
+    .navbar__menu {
+        display: flex;
+        align-items: center;
+        width: 274px;
+        padding: 0 4px;
+        gap: 40px;
+    }
+
+    .navbar__menu a {
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 24px;
+        transition: var(--transition);
+    }
+
+    .navbar .button {
+        display: inline-flex;
+        width: 160px;
+        height: 44px;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 20px;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 22px;
+    }
+
+    .navbar__toggle {
+        display: none;
+    }
+
+    .mobile-nav {
+        display: none;
+    }
+}
+
+/* ==================== Large Desktop ==================== */
+@media (min-width: 1440px) {
+    .navbar__right {
+        width: min(100%, 531px);
+    }
+
+    .navbar__menu {
+        gap: 48px;
+    }
+}
