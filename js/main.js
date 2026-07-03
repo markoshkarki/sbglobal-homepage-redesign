@@ -19,6 +19,18 @@ mobileNavLinks.forEach((link) => {
     link.addEventListener("click", () => {
         toggle.classList.remove("active");
         mobileNav.classList.remove("active");
-        toggle.setAttribute("aria-expanded", "false")
-    })
-})
+        toggle.setAttribute("aria-expanded", "false");
+    });
+});
+
+/* ==================== Tools Marquee ==================== */
+
+const toolsTrack = document.querySelector(".tools__track");
+
+if (toolsTrack && window.innerWidth < 1280) {
+    [...toolsTrack.children].forEach((tool) => {
+        const clone = tool.cloneNode(true);
+        clone.setAttribute("aria-hidden", "true");
+        toolsTrack.appendChild(clone);
+    });
+}
