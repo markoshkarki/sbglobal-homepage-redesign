@@ -1,4 +1,4 @@
-/* ==================== Mobile Navigation ==================== */
+// Mobile navigation
 
 const toggle = document.querySelector(".navbar__toggle");
 const mobileNav = document.querySelector(".mobile-nav");
@@ -23,7 +23,7 @@ mobileNavLinks.forEach((link) => {
     });
 });
 
-/* ==================== Tools Marquee ==================== */
+// Tools marquee
 
 const toolsTrack = document.querySelector(".tools__track");
 
@@ -34,3 +34,42 @@ if (toolsTrack && window.innerWidth < 1280) {
         toolsTrack.appendChild(clone);
     });
 }
+
+// Swiper
+
+const testimonialsSwiper = new Swiper(".testimonials__slider", {
+    loop: false,
+    rewind: true,
+
+    speed: 1000,
+
+    spaceBetween: 20,
+
+    autoHeight: false,
+    slidesOffsetBefore: 20,
+    slidesOffsetAfter: 20,
+
+    autoplay: {
+        delay: 1800,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: true,
+    },
+
+    breakpoints: {
+        0: {
+            slidesPerView: 1.1,
+        },
+
+        768: {
+            slidesPerView: 2.1,
+        },
+
+        1024: {
+            slidesPerView: 3,
+        },
+
+        1280: {
+            slidesPerView: 4,
+        },
+    },
+});
