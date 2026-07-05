@@ -97,7 +97,7 @@
         line-height: 1.5;
     }
 
-    /* ==================== Portfolio ==================== */
+    /* Portfolio */
 
     .portfolio {
         padding: 80px 0;
@@ -161,7 +161,7 @@
         padding: 0 28px;
     }
 
-    /* ==================== Our Tools ==================== */
+    /* Our Tools */
 
     .tools {
         padding: 80px 0;
@@ -207,6 +207,72 @@
 
     .tool__name {
         font-size: 14px;
+    }
+
+    /* Testimonials */
+
+    .testimonials {
+        padding: 80px 0;
+    }
+
+    .testimonials__badge {
+        width: auto;
+        padding: 8px 20px;
+        font-size: 18px;
+    }
+
+    .testimonials__title {
+        max-width: 700px;
+        font-size: 40px;
+    }
+
+    .testimonials__slider {
+        margin-top: 64px;
+    }
+
+    .testimonial-card {
+        min-height: 340px;
+        padding: 24px;
+    }
+
+    .testimonial-card__review {
+        font-size: 15px;
+    }
+
+    .testimonial-card__name {
+        font-size: 18px;
+    }
+
+    .testimonial-card__role {
+        font-size: 13px;
+    }
+
+    .testimonials__trusted {
+        margin-top: 56px;
+    }
+
+    /* CTA */
+
+    .cta {
+        padding: 80px 0;
+    }
+
+    .cta__title {
+        max-width: 500px;
+        font-size: 40px;
+    }
+
+    .cta__description {
+        max-width: 500px;
+        margin-top: 18px;
+        font-size: 18px;
+    }
+
+    .cta__button {
+        min-width: 260px;
+        height: 60px;
+        margin-top: 40px;
+        font-size: 18px;
     }
 }
 
@@ -510,7 +576,8 @@
     .process-card:nth-child(5) {
         transform: translateY(-6px);
     }
-    /* ==================== Portfolio ==================== */
+
+    /* Portfolio */
 
     .portfolio__slider {
         margin-top: 80px;
@@ -564,6 +631,41 @@
 
     .tool__name {
         font-size: 15px;
+    }
+
+    /* Testimonials */
+
+    .testimonials {
+        padding: 100px 0;
+    }
+
+    .testimonials__title {
+        max-width: 700px;
+        font-size: 56px;
+    }
+
+    .testimonials__slider {
+        margin-top: 72px;
+    }
+
+    .testimonial-card {
+        min-height: 360px;
+        padding: 28px;
+    }
+
+    .testimonial-card__review {
+        font-size: 16px;
+    }
+
+    .testimonials__trusted {
+        margin-top: 64px;
+    }
+
+    /* CTA */
+
+    .cta__title {
+        max-width: 700px;
+        font-size: 56px;
     }
 }
 
@@ -628,7 +730,7 @@
         max-width: 290px;
     }
 
-    /* ==================== Process ==================== */
+    /* Process */
 
     .process {
         padding: 140px 0;
@@ -689,7 +791,7 @@
         font-size: 14px;
     }
 
-    /* ==================== Portfolio ==================== */
+    /* Portfolio */
 
     .portfolio {
         padding: 100px 0;
@@ -826,75 +928,9 @@
     .tool:nth-child(n + 11) {
         transform: translateX(130px);
     }
-}
 
-/* ==================== Testimonials ==================== */
+    /* Testimonials */
 
-@media (min-width: 768px) {
-    .testimonials {
-        padding: 80px 0;
-    }
-
-    .testimonials__title {
-        max-width: 700px;
-        font-size: 40px;
-    }
-
-    .testimonials__slider {
-        margin-top: 64px;
-    }
-
-    .testimonial-card {
-        min-height: 340px;
-        padding: 24px;
-    }
-
-    .testimonial-card__review {
-        font-size: 15px;
-    }
-
-    .testimonial-card__name {
-        font-size: 18px;
-    }
-
-    .testimonial-card__role {
-        font-size: 13px;
-    }
-
-    .testimonials__trusted {
-        margin-top: 56px;
-    }
-}
-
-@media (min-width: 1024px) {
-    .testimonials {
-        padding: 100px 0;
-    }
-
-    .testimonials__title {
-        max-width: 700px;
-        font-size: 56px;
-    }
-
-    .testimonials__slider {
-        margin-top: 72px;
-    }
-
-    .testimonial-card {
-        min-height: 360px;
-        padding: 28px;
-    }
-
-    .testimonial-card__review {
-        font-size: 16px;
-    }
-
-    .testimonials__trusted {
-        margin-top: 64px;
-    }
-}
-
-@media (min-width: 1280px) {
     .testimonials {
         padding: 120px 0;
     }
@@ -928,5 +964,40 @@
 
     .testimonials__trusted {
         margin-top: 72px;
+    }
+
+    /* CTA */
+
+    .cta {
+        padding: 100px 0;
+    }
+
+    .cta__title {
+        max-width: 900px;
+        font-size: 64px;
+    }
+
+    .cta__description {
+        max-width: 700px;
+        margin-top: 20px;
+        font-size: 18px;
+    }
+
+    .cta__button {
+        min-width: 280px;
+        height: 64px;
+
+        margin-top: 48px;
+
+        font-size: 20px;
+    }
+
+    .cta__button:hover {
+        background: var(--color-white);
+        color: var(--color-black);
+    }
+
+    .cta__button:hover svg {
+        transform: translate(3px, -3px);
     }
 }
