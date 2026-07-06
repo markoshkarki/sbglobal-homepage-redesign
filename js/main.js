@@ -23,19 +23,29 @@ mobileNavLinks.forEach((link) => {
     });
 });
 
-// Tools marquee
+// Tools Carousel
+if (window.innerWidth < 1280) {
+    const emblaNode = document.querySelector(".embla");
 
-const toolsTrack = document.querySelector(".tools__track");
-
-if (toolsTrack && window.innerWidth < 1280) {
-    [...toolsTrack.children].forEach((tool) => {
-        const clone = tool.cloneNode(true);
-        clone.setAttribute("aria-hidden", "true");
-        toolsTrack.appendChild(clone);
-    });
+    const embla = EmblaCarousel(
+        emblaNode,
+        {
+            loop: true,
+            dragFree: true,
+            align: "start",
+        },
+        [
+            EmblaCarouselAutoScroll({
+                speed: 3,
+                startDelay: 0,
+                stopOnInteraction: false,
+                stopOnMouseEnter: false,
+            }),
+        ],
+    );
 }
 
-// Swiper
+// Testimonials Swiper
 
 const testimonialsSwiper = new Swiper(".testimonials__slider", {
     loop: false,

@@ -172,7 +172,6 @@
     }
 
     .tools__badge {
-        width: auto;
         padding: 8px 20px;
         font-size: 18px;
     }
@@ -190,19 +189,14 @@
         margin-top: 72px;
     }
 
-    .tools__track {
-        gap: 64px;
-        animation-duration: 15s;
+    .embla__slide {
+        gap: 16px;
+        margin-right: 54px;
     }
 
-    .tool {
-        gap: 14px;
-        padding-inline: 16px;
-    }
-
-    .tool__logo {
-        width: 56px;
-        height: 56px;
+    .tool__icon {
+        width: 64px;
+        height: 64px;
     }
 
     .tool__name {
@@ -635,6 +629,8 @@
         flex-shrink: 0;
     }
 
+    /* Tools */
+
     .tools {
         padding: 100px 0;
     }
@@ -656,19 +652,13 @@
         margin-top: 80px;
     }
 
-    .tools__track {
-        gap: 80px;
-        animation-duration: 15s;
+    .embla__slide {
+        margin-right: 56px;
     }
 
-    .tool {
-        gap: 16px;
-        padding-inline: 20px;
-    }
-
-    .tool__logo {
-        width: 64px;
-        height: 64px;
+    .tool__icon {
+        width: 72px;
+        height: 72px;
     }
 
     .tool__name {
@@ -951,6 +941,8 @@
         margin-top: 12px;
     }
 
+    /* Tools */
+
     .tools {
         padding: 140px 0;
     }
@@ -969,27 +961,23 @@
         overflow: visible;
     }
 
-    .tools__slider {
-        margin-top: 96px;
-        overflow: visible;
-    }
-
-    .tools__track {
+    .embla__container {
         display: grid;
+
         grid-template-columns: repeat(5, 200px);
-        /* justify-content: space-between; */
+
+        justify-content: center;
+
         gap: 64px 48px;
-
-        width: 100%;
-
-        animation: none;
-        transform: none;
     }
 
-    .tool {
+    .embla__slide {
+        margin-right: 0;
+
         display: flex;
         flex-direction: column;
         align-items: center;
+
         gap: 16px;
     }
 
@@ -1010,8 +998,9 @@
         text-align: center;
     }
 
-    /* Center the last row */
-    .tool:nth-child(n + 11) {
+    /* Center last row */
+
+    .embla__slide:nth-child(n + 11):nth-child(-n + 14) {
         transform: translateX(130px);
     }
 
@@ -1079,8 +1068,9 @@
     }
 
     .cta__button:hover {
-        background: var(--color-white);
-        color: var(--color-black);
+        background: var(--color-secondary);
+        color: var(--color-primary);
+        border: 1px solid #383838;
     }
 
     .cta__button:hover svg {

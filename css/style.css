@@ -136,7 +136,7 @@ body {
     background-color: rgba(0, 0, 0, 0.96);
     backdrop-filter: blur(12px);
     border: 1px solid rgba(255, 255, 255, 0.2);
-    box-shadow: 3px 3px 5px rgba(255, 255, 255, 0.2);
+    box-shadow: 2px 2px 4px rgba(255, 255, 255, 0.2);
     border-radius: 16px;
     opacity: 0;
     visibility: hidden;
@@ -683,9 +683,11 @@ body {
 
 .tools__title {
     max-width: 320px;
+
     font-size: 24px;
     font-weight: 600;
     line-height: 1.3;
+
     text-align: center;
 }
 
@@ -697,26 +699,25 @@ body {
     border-radius: var(--radius-lg);
 }
 
+/* Embla */
+
 .tools__slider {
     margin-top: 60px;
     overflow: hidden;
 }
 
-.tools__track {
+.embla__container {
     display: flex;
-    gap: 16px;
-
-    width: max-content;
+    align-items: center;
 }
 
-.tool {
-    flex-shrink: 0;
+.embla__slide {
+    flex: 0 0 auto;
     display: flex;
     flex-direction: column;
     align-items: center;
-
-    gap: 12px;
-    padding-inline: 12px;
+    justify-content: center;
+    margin-right: 50px;
 }
 
 .tool__icon {
@@ -729,40 +730,20 @@ body {
 }
 
 .tool__logo {
-    max-width: 100%;
-    max-height: 100%;
-
-    width: auto;
-    height: auto;
-
+    width: 100%;
+    height: 100%;
     object-fit: contain;
 }
 
 .tool__name {
-    white-space: nowrap;
+    margin-top: 12px;
+
     font-size: 14px;
     font-weight: 700;
     line-height: 1.4;
 
+    white-space: nowrap;
     text-align: center;
-}
-
-.tools__track {
-    display: flex;
-    width: max-content;
-    gap: 24px;
-
-    animation: marquee 16s linear infinite;
-}
-
-@keyframes marquee {
-    from {
-        transform: translateX(0);
-    }
-
-    to {
-        transform: translateX(-85%);
-    }
 }
 
 /* ==================== Testimonials ==================== */
